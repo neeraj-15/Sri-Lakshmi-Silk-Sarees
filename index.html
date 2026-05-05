@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sri Lakshmi Silk Sarees</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+}
+
+/* Header with logo */
+header {
+  background: #8B0000;
+  color: white;
+  padding: 10px 15px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 45px;
+  width: 45px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: white;
+}
+
+.brand-name {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Instagram Button */
+.insta-btn {
+  text-align: center;
+  padding: 10px;
+}
+
+.insta-btn a {
+  background: #E1306C;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 30px;
+  background: #ffe6e6;
+}
+
+.hero h1 {
+  color: #8B0000;
+}
+
+/* Products */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  padding: 15px;
+}
+
+.product {
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.price {
+  color: #8B0000;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.btn {
+  background: #25D366;
+  color: white;
+  padding: 10px;
+  border: none;
+  width: 100%;
+  border-radius: 6px;
+  margin-top: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background: #8B0000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Floating WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <img src="C:\Users\Admin\Downloads\logo.png" class="logo">
+    <div class="brand-name">Sri Lakshmi Silk Sarees</div>
+  </div>
+</header>
+
+<!-- Instagram Button -->
+<div class="insta-btn">
+  <a href="https://www.instagram.com/sri_lakshmi_silks__?igsh=MXM5emhjcDduZ28waw==" target="_blank">
+    Follow us on Instagram 📸
+  </a>
+</div>
+
+<!-- Hero -->
+<div class="hero">
+  <h1>Premium Silk Sarees Starting at ₹600</h1>
+  <p>Traditional | Wedding | Designer Collection</p>
+</div>
+
+<!-- Products -->
+<div class="products">
+
+  <div class="product">
+    <img src="C:\Users\Admin\Downloads\kanchipuram.png">
+    <h4>Bridal Kanchipuram Silk Saree</h4>
+    <p class="price">₹2,499</p>
+    <button class="btn" onclick="order('Bridal Kanchipuram Silk Saree ₹2499')">
+      Order on WhatsApp
+    </button>
+  </div>
+
+  <div class="product">
+    <img src="C:\Users\Admin\Downloads\zar.png">
+    <h4>Golden Zari Designer Saree</h4>
+    <p class="price">₹1,899</p>
+    <button class="btn" onclick="order('Golden Zari Designer Saree ₹1899')">
+      Order on WhatsApp
+    </button>
+  </div>
+
+  <div class="product">
+    <img src="C:\Users\Admin\Downloads\silk.png">
+    <h4>Traditional Festive Silk Saree</h4>
+    <p class="price">₹1,699</p>
+    <button class="btn" onclick="order('Traditional Festive Silk Saree ₹1699')">
+      Order on WhatsApp
+    </button>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  📞 WhatsApp: +91 9618036545 <br>
+  🚚 Cash on Delivery Available <br>
+  📸 Instagram: 
+  <a href="https://www.instagram.com/sri_lakshmi_silks__?igsh=MXM5emhjcDduZ28waw==" 
+     target="_blank" 
+     style="color:#ffd700; text-decoration:none;">
+     @sri_lakshmi_silks__
+  </a>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="whatsapp-float" href="https://wa.me/919618036545" target="_blank">💬</a>
+
+<script>
+function order(product) {
+  let phone = "919618036545";
+  let message = "Hi, I want to order: " + product;
+  window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(message));
+}
+</script>
+
+</body>
+</html>
